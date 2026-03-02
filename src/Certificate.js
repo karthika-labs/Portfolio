@@ -1,0 +1,35 @@
+export const certificates = [
+  {
+    title: "Full Stack Development By IITM Pravartak",
+    issuer: "IITM Pravartak",
+    year: "2025",
+    link: "/certificates/IITM-pravatak.pdf",
+  },
+  {
+    title: "React.js",
+    issuer: "GUVI",
+    year: "2025",
+    link: "/certificates/React_JS.png",
+  },
+  {
+    title: "Node.js",
+    issuer: "GUVI",
+    year: "2025",
+    link: "/certificates/NodeJS.png",
+  },
+  {
+    title: "Advanced JavaScript",
+    issuer: "GUVI",
+    year: "2025",
+    link: "/certificates/Advanced_JS.png",
+  },
+  {
+    title: "HTML, CSS & Tailwind CSS",
+    issuer: "GUVI",
+    year: "2024",
+    link: "/certificates/HTML_CSS_TailwindCSS.png",
+  },
+];
+
+export const driveFolderLink =
+  "https://drive.google.com/drive/folders/1tRhy8_jstvoQ1DbCFRaYhJ4rb9zu5tn4";
