@@ -32,4 +32,4 @@ export const certificates = [
 ];
 
 export const driveFolderLink =
-  "https://drive.google.com/drive/folders/1tRhy8_jstvoQ1DbCFRaYhJ4rb9zu5tn4";
+  "https://drive.google.com/drive/folders/10eGMxNeoqK6i-JBf2KwxvXQ5KECb-uJU?usp=sharing";
