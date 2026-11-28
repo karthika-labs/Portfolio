@@ -102,12 +102,7 @@ function Prtfolio() {
               </h2>
 
               <p className="text-gray-400 max-w-xl">
-                I build scalable web applications with authentication, REST
-                APIs, and responsive UI. Currently applying Python automation
-                to embedded signal-verification workflows at Volvo Group,
-                alongside hands-on MERN stack development. Focused on clean
-                architecture, efficient state management, and
-                production-ready deployment.
+I build scalable web applications with authentication, REST APIs, and responsive UI. At Volvo Group I develop C++ test automation for vehicle ECUs and verify CAN communication, alongside hands-on MERN stack development. Focused on clean architecture, efficient state management, and production-ready deployment.
               </p>
 
               <div className="flex flex-wrap gap-4">
