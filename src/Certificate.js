@@ -3,7 +3,7 @@ export const certificates = [
     title: "Full Stack Development By IITM Pravartak",
     issuer: "IITM Pravartak",
     year: "2025",
-    link: "/certificates/IITM-pravatak.pdf",
+    link: "https://drive.google.com/file/d/1ALfr2-8KpIZZUi414rPTt-n5sU_F08BN/view?usp=sharing",
   },
   {
     title: "React.js",

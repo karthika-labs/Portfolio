@@ -27,46 +27,51 @@ export const projects = [
   },
   {
     id: 2,
-    title: "Invoice Management System",
-    image: "invoice.png",
+    title: "Online Loan Application & Verification System",
     objective:
-      "A React-based invoice management application with dynamic tax calculations, PDF export, status-based sorting/filtering, and full invoice CRUD, backed by a context-driven state layer.",
-    stacks: [
-      "React",
-      "Context API",
-      "Formik",
-      "Tailwind CSS",
-      "React Router",
-      "Axios",
-      "jsPDF",
-      "html2canvas",
-    ],
-    demoLinks: {
-      frontend: "https://gilded-churros-2acef4.netlify.app/",
-    },
+      "A role-based loan management system with a multi-stage approval workflow for applicants, verifiers and administrators. JWT-secured REST APIs and an indexed MySQL schema power a responsive React interface for application status tracking.",
+    stacks: ["React", "Node.js", "Express", "MySQL", "JWT", "React Bootstrap"],
     sourceLinks: {
-      frontend:
-        "https://github.com/karthika-labs/Guvi-project-2-InvoiceManagement",
+      frontend: "https://github.com/karthika-labs/loan-appversys-app",
+      backend: "https://github.com/karthika-labs/loan-verification-system",
     },
   },
   {
     id: 3,
-    title: "Smart Expense Tracker",
-    image: "expense.png",
+    title: "Invoice Management App",
+    image: "invoice.png",
     objective:
-      "A React expense-tracking application with category-wise classification, date-based filtering, grouped views, and visual totals using pie and bar charts.",
-    stacks: ["React", "Context API", "Formik", "Tailwind CSS", "Recharts"],
+      "A full-stack invoice management app with user registration and login (JWT), per-user invoice CRUD through a REST API and MongoDB, Redux Toolkit state management, invoice line items with tax and automatic totals, Paid/Pending status filtering, and print and PDF export.",
+    stacks: [
+      "React",
+      "Redux Toolkit",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "JWT",
+      "Formik",
+      "Tailwind CSS",
+      "jsPDF",
+    ],
     demoLinks: {
-      frontend: "https://statuesque-sable-2e4d8e.netlify.app/",
+      frontend: "https://phenomenal-creponne-238f3f.netlify.app/",
     },
     sourceLinks: {
-      frontend: "https://github.com/karthika-labs/Guvi-project-1",
+      frontend: "https://github.com/karthika-labs/Guvi-project-2-InvoiceManagement",
+      backend: "https://github.com/karthika-labs/Guvi-project-2-InvoiceManagement/tree/main/server",
     },
   },
 ];
 
 // Smaller, focused projects — shown as a compact strip below the main cards.
 export const miniProjects = [
+  {
+    id: 0,
+    title: "Expense Tracker",
+    stack: "React",
+    description:
+      "Add, edit and delete expenses with category and date filters and spending charts (Chart.js).",
+  },
   {
     id: 1,
     title: "Shopping Cart",

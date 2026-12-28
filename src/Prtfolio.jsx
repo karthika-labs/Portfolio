@@ -102,7 +102,7 @@ function Prtfolio() {
               </h2>
 
               <p className="text-gray-400 max-w-xl">
-I build scalable web applications with authentication, REST APIs, and responsive UI. At Volvo Group I develop C++ test automation for vehicle ECUs and verify CAN communication, alongside hands-on MERN stack development. Focused on clean architecture, efficient state management, and production-ready deployment.
+Full stack developer building web apps with React, Node.js, Express and MongoDB/MySQL, with JWT authentication and REST APIs. Also working in test automation at Volvo Group.
               </p>
 
               <div className="flex flex-wrap gap-4">
@@ -144,14 +144,7 @@ I build scalable web applications with authentication, REST APIs, and responsive
             <h2 className="text-3xl  font-bold text-center mb-6">About Me</h2>
 
             <p className="text-gray-400 max-w-3xl mx-auto text-center mb-16">
-              I'm a Full Stack Developer with hands-on MERN stack experience
-              building secure, scalable web applications — authentication,
-              REST APIs, and SQL/NoSQL database design (MySQL, MongoDB). I'm
-              currently a Graduate Apprentice Trainee at Volvo Group, where I
-              apply Python automation to embedded signal-verification
-              workflows, which has sharpened my requirement analysis and
-              problem-solving skills. I enjoy continuous learning and bringing
-              a structured, test-driven mindset to the software I build.
+              I'm a full stack developer with hands-on MERN experience, building web apps with authentication, REST APIs and MySQL/MongoDB databases. I'm currently a Graduate Apprentice Trainee at Volvo Group, working in test automation.
             </p>
 
             <div className="grid md:grid-cols-2 gap-10">
@@ -160,8 +153,7 @@ I build scalable web applications with authentication, REST APIs, and responsive
                   Frontend
                 </h3>
                 <p className="text-gray-400">
-                  React.js (Hooks), State Management, Tailwind CSS, Bootstrap,
-                  Responsive UI, API Integration, Protected Routes.
+                  React.js, Redux Toolkit, Tailwind CSS, Bootstrap.
                 </p>
               </div>
 
@@ -170,8 +162,7 @@ I build scalable web applications with authentication, REST APIs, and responsive
                   Backend
                 </h3>
                 <p className="text-gray-400 ">
-                  Node.js, Express.js, REST API Design, JWT Authentication,
-                  Middleware, CRUD & Validation.
+                  Node.js, Express.js, REST APIs, JWT Authentication.
                 </p>
               </div>
 
@@ -180,9 +171,7 @@ I build scalable web applications with authentication, REST APIs, and responsive
                   Databases
                 </h3>
                 <p className="text-gray-400">
-                  MySQL (Schema Design, Normalization, Indexing, Query
-                  Optimization) and MongoDB (Schema Design, Aggregation, Data
-                  Relationships).
+                  MySQL and MongoDB.
                 </p>
               </div>
 
@@ -191,8 +180,7 @@ I build scalable web applications with authentication, REST APIs, and responsive
                   Automation & Tools
                 </h3>
                 <p className="text-gray-400">
-                  Python (data cleaning, signal-log analysis), CANoe, CAPL,
-                  Git, GitHub, Postman, VS Code.
+                  Python, CANoe, CAPL, Git, GitHub, Postman.
                 </p>
               </div>
             </div>

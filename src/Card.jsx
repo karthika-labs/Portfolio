@@ -101,15 +101,17 @@ function Card({ project }) {
                     hover:shadow-2xl hover:shadow-fuchsia-500/10 hover:scale-[1.02] transition duration-300
                     flex flex-col h-full w-full"
     >
-      {/* Image */}
-      <div className="group relative rounded-lg overflow-hidden">
-        <img
-          className="w-full h-48 object-cover transition duration-500 group-hover:scale-110"
-          src={project.image}
-          alt={`${project.title} preview`}
-        />
-        <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition"></div>
-      </div>
+      {/* Image (only when the project has a screenshot) */}
+      {project.image && (
+        <div className="group relative rounded-lg overflow-hidden">
+          <img
+            className="w-full h-48 object-cover transition duration-500 group-hover:scale-110"
+            src={project.image}
+            alt={`${project.title} preview`}
+          />
+          <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition"></div>
+        </div>
+      )}
 
       {/* Title */}
       <h5 className="mt-6 mb-2 text-2xl font-semibold">{project.title}</h5>
