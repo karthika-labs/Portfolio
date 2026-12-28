@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import Card from "./Card";
-import { projects, miniProjects } from "./Projects";
+import { projects, miniProjects, dataProject } from "./Projects";
 import { skillCategories } from "./Skills";
 import { certificates, driveFolderLink } from "./Certificate";
 import Experience from "./Experience.jsx";
@@ -230,6 +230,53 @@ Full stack developer building web apps with React, Node.js, Express and MongoDB/
               {projects.map((project) => (
                 <Card key={project.id} project={project} />
               ))}
+            </div>
+
+            {/* Data analytics project */}
+            <div className="mt-16 max-w-4xl mx-auto">
+              <h5 className="text-lg font-semibold text-fuchsia-400 mb-6 text-center">
+                Data Analytics Project
+              </h5>
+              <div className="bg-white/5 p-6 md:p-8 rounded-xl border border-white/10 hover:border-fuchsia-400 transition">
+                <div className="flex flex-wrap justify-between items-center gap-2 mb-2">
+                  <h6 className="text-xl font-semibold">{dataProject.title}</h6>
+                  <span className="text-xs px-2 py-1 rounded-full bg-fuchsia-500/10 text-fuchsia-300 border border-fuchsia-500/20">
+                    {dataProject.tag}
+                  </span>
+                </div>
+                <p className="text-xs text-gray-500 mb-3">{dataProject.note}</p>
+                <p className="text-gray-400 mb-4">{dataProject.description}</p>
+                <div className="flex flex-wrap gap-2 mb-5">
+                  {dataProject.stacks.map((t) => (
+                    <span
+                      key={t}
+                      className="text-xs px-2.5 py-1 rounded-full bg-white/10 text-gray-300 border border-white/10"
+                    >
+                      {t}
+                    </span>
+                  ))}
+                </div>
+                <div className="flex gap-3 flex-wrap">
+                  {dataProject.demoLinks?.dashboard && (
+                    <a
+                      href={dataProject.demoLinks.dashboard}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="px-5 py-2 bg-fuchsia-500 hover:bg-fuchsia-600 transition rounded-lg font-semibold"
+                    >
+                      Live Dashboard
+                    </a>
+                  )}
+                  <a
+                    href={dataProject.sourceLinks.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-5 py-2 border border-white/20 hover:border-fuchsia-400 transition rounded-lg font-semibold"
+                  >
+                    Source Code
+                  </a>
+                </div>
+              </div>
             </div>
 
             {/* Mini projects strip */}

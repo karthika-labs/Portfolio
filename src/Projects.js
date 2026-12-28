@@ -31,6 +31,9 @@ export const projects = [
     objective:
       "A role-based loan management system with a multi-stage approval workflow for applicants, verifiers and administrators. JWT-secured REST APIs and an indexed MySQL schema power a responsive React interface for application status tracking.",
     stacks: ["React", "Node.js", "Express", "MySQL", "JWT", "React Bootstrap"],
+    demoLinks: {
+      frontend: "https://endearing-smakager-aa6935.netlify.app/",
+    },
     sourceLinks: {
       frontend: "https://github.com/karthika-labs/loan-appversys-app",
       backend: "https://github.com/karthika-labs/loan-verification-system",
@@ -87,3 +90,18 @@ export const miniProjects = [
       "Dynamic grid generation with card-flip logic and score tracking.",
   },
 ];
+
+// Additional project outside the full-stack set — shown as its own card.
+export const dataProject = {
+  title: "Retail Sales & Customer Analytics Dashboard",
+  tag: "Data Analytics",
+  note: "Self-driven project on a simulated dataset of 5,000 orders",
+  description:
+    "An end-to-end analytics pipeline: Python generates and cleans the order data, SQL queries calculate KPIs, regional and monthly trends and top products, and a Chart.js dashboard presents the results. The analysis found that profit margin falls by 5.4 points at the maximum discount level.",
+  stacks: ["Python", "pandas", "NumPy", "SQL", "SQLite", "Chart.js"],
+  // Add a live dashboard link here once it is deployed.
+  demoLinks: {},
+  sourceLinks: {
+    github: "https://github.com/karthika-labs/Retail-Sales-Customer-Analytics_Dashboard",
+  },
+};
